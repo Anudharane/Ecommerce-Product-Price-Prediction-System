@@ -1,0 +1,17 @@
+{
+  "name": "PriceOracle AI Dashboard",
+  "short_name": "PriceOracle",
+  "description": "AI-powered e-commerce price prediction dashboard.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/static/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
